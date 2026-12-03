@@ -67,6 +67,6 @@ https://java-springboot-product-management.onrender.com/
 
 ![Screenshot 1](pictues/Screenshot%202026-12-03%20093506.png)
 
-![Screenshot 2](pictues/IMAGE_2_FILENAME.png)
+![Screenshot 2](pictues/pictues/Screenshot%202026-12-03%20092853.png)
 
-![Screenshot 3](pictues/IMAGE_3_FILENAME.png)
+![Screenshot 3]pictues/Screenshot%202026-12-03%20093506.png)
