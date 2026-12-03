@@ -1,0 +1,13 @@
+body {
+    background: #f5f7fa;
+}
+.card {
+    border: 0;
+}
+.table td, .table th {
+    white-space: nowrap;
+}
+.low-stock {
+    color: #b02a37;
+    font-weight: 600;
+}
