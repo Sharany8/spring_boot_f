@@ -60,8 +60,13 @@ mvn clean package
 java -jar target/product-management-system-1.0.0.jar
 
 Then open:
-http://localhost:8080/
+https://java-springboot-product-management.onrender.com/
 
 ## Screenshots
+## Screenshots
 
-![Product Management System](pictues/Screenshot%202026-12-03%20093506.png)
+![Screenshot 1](pictues/Screenshot%202026-12-03%20093506.png)
+
+![Screenshot 2](pictues/IMAGE_2_FILENAME.png)
+
+![Screenshot 3](pictues/IMAGE_3_FILENAME.png)
