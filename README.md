@@ -63,10 +63,9 @@ Then open:
 https://java-springboot-product-management.onrender.com/
 
 ## Screenshots
-## Screenshots
 
 ![Screenshot 1](pictues/Screenshot%202026-12-03%20093506.png)
 
-![Screenshot 2](pictues/pictues/Screenshot%202026-12-03%20092853.png)
+![Screenshot 2](pictues/Screenshot%202026-12-03%20092853.png)
 
-![Screenshot 3]pictues/Screenshot%202026-12-03%20093506.png)
+![Screenshot 3](pictues/Screenshot%202026-12-03%20093506.png)
