@@ -82,6 +82,7 @@ GET /api/v1/products/reports/top-stock?limit=5
   "price": 799.00,
   "quantity": 25
 }
+<<<<<<< HEAD
 
 ## Validation
 - Product name required
@@ -101,3 +102,6 @@ GET /api/v1/products/reports/top-stock?limit=5
 5. fetch() connects the JavaScript frontend to REST APIs.
 6. URLSearchParams safely creates encoded query parameters.
 7. DELETE handles 204 No Content without calling response.json().
+=======
+ 
+>>>>>>> d812505286e26748e3b78d6e5e373a9f6a615762

@@ -6,3 +6,7 @@ target/
 .project
 .settings/
 .DS_Store
+<<<<<<< HEAD
+=======
+.env
+>>>>>>> d812505286e26748e3b78d6e5e373a9f6a615762
