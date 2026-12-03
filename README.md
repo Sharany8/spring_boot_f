@@ -62,33 +62,6 @@ java -jar target/product-management-system-1.0.0.jar
 Then open:
 http://localhost:8080/
 
-## REST API
+## Screenshots
 
-### CRUD
-GET    /api/v1/products
-GET    /api/v1/products/{id}
-POST   /api/v1/products
-PUT    /api/v1/products/{id}
-DELETE /api/v1/products/{id}
-
-### Reports
-GET /api/v1/products/reports/category?category=Electronics
-GET /api/v1/products/reports/top-stock?limit=5
-
-## Example POST JSON
-{
-  "productName": "Wireless Mouse",
-  "category": "Electronics",
-  "price": 799.00,
-  "quantity": 25
-}
-https://java-springboot-product-management.onrender.com/
-https://github.com/Sharany8/spring_boot_f/blob/main/pictues/Screenshot%202026-12-02%20155222.png
-https://github.com/Sharany8/spring_boot_f/blob/main/pictues/Screenshot%202026-12-03%20092853.png
-https://github.com/Sharany8/spring_boot_f/blob/main/pictues/Screenshot%202026-12-03%20093506.png
-
-
-
-
-
-
+![Product Management System](pictues/Screenshot%202026-12-03%20093506.png)
